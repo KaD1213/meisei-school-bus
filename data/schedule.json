@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-30T00:19:20.599518+00:00",
+  "generated_at": "2026-11-30T13:44:18.214128+00:00",
   "source_site": "https://www.fgmeisei.ed.jp/",
   "routes": {
     "hainan": {
@@ -692,5 +692,7 @@
   },
   "last_topic_title": "2026年11月変更案内",
   "last_topic_url": "https://www.fgmeisei.ed.jp/topics/13173/",
-  "update_errors": []
+  "update_errors": [
+    "https://www.fgmeisei.ed.jp/topics/13267/ hainan: カレンダーの日付行が不足しています"
+  ]
 }
