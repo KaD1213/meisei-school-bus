@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-30T13:44:18.214128+00:00",
+  "generated_at": "2026-12-12T12:54:27.893260+00:00",
   "source_site": "https://www.fgmeisei.ed.jp/",
   "routes": {
     "hainan": {
       "name": "榛南線",
-      "coverage_month": "2026-11",
-      "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf",
+      "coverage_month": "2026-12",
+      "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf",
       "stops": [
         "藤枝駅南口",
         "御前崎車庫前",
@@ -326,373 +326,373 @@
         }
       },
       "overrides": {
-        "2026-11-01": {
-          "status": "no_service",
-          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+        "2026-12-01": {
+          "status": "changed",
+          "mode": "A",
+          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf",
+          "departures": [
+            "17:30",
+            "19:20"
+          ],
+          "departure_labels": [
+            "2便",
+            "3便"
+          ]
         },
-        "2026-11-02": {
+        "2026-12-02": {
+          "status": "changed",
+          "mode": "A",
+          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf",
+          "note": "変更後の時刻は公式PDFを確認してください。"
+        },
+        "2026-12-03": {
           "status": "special",
           "mode": "A",
-          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
         },
-        "2026-11-03": {
-          "status": "no_service",
-          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
-        },
-        "2026-11-04": {
+        "2026-12-04": {
           "status": "special",
           "mode": "A",
-          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
         },
-        "2026-11-05": {
-          "status": "special",
-          "mode": "A",
-          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
-        },
-        "2026-11-06": {
-          "status": "special",
-          "mode": "A",
-          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
-        },
-        "2026-11-07": {
+        "2026-12-05": {
           "status": "special",
           "mode": "C",
-          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
         },
-        "2026-11-08": {
+        "2026-12-06": {
           "status": "no_service",
-          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
         },
-        "2026-11-09": {
+        "2026-12-07": {
           "status": "special",
           "mode": "A",
-          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
         },
-        "2026-11-10": {
+        "2026-12-08": {
           "status": "special",
           "mode": "A",
-          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
         },
-        "2026-11-11": {
+        "2026-12-09": {
           "status": "special",
           "mode": "A",
-          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
         },
-        "2026-11-12": {
+        "2026-12-10": {
           "status": "special",
           "mode": "A",
-          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
         },
-        "2026-11-13": {
+        "2026-12-11": {
           "status": "special",
           "mode": "A",
-          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
         },
-        "2026-11-14": {
-          "status": "special",
-          "mode": "B",
-          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
-        },
-        "2026-11-15": {
-          "status": "no_service",
-          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
-        },
-        "2026-11-16": {
-          "status": "special",
-          "mode": "A",
-          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
-        },
-        "2026-11-17": {
-          "status": "special",
-          "mode": "A",
-          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
-        },
-        "2026-11-18": {
-          "status": "changed",
-          "mode": "A",
-          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf",
-          "departures": [
-            "13:30",
-            "17:10",
-            "19:20"
-          ],
-          "departure_labels": [
-            "1便",
-            "2便",
-            "3便"
-          ]
-        },
-        "2026-11-19": {
-          "status": "changed",
-          "mode": "A",
-          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf",
-          "departures": [
-            "13:30",
-            "17:10",
-            "19:20"
-          ],
-          "departure_labels": [
-            "1便",
-            "2便",
-            "3便"
-          ]
-        },
-        "2026-11-20": {
-          "status": "changed",
-          "mode": "A",
-          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf",
-          "departures": [
-            "13:30",
-            "17:10",
-            "19:20"
-          ],
-          "departure_labels": [
-            "1便",
-            "2便",
-            "3便"
-          ]
-        },
-        "2026-11-21": {
+        "2026-12-12": {
           "status": "special",
           "mode": "D",
-          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
         },
-        "2026-11-22": {
+        "2026-12-13": {
           "status": "no_service",
-          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
         },
-        "2026-11-23": {
+        "2026-12-14": {
           "status": "special",
           "mode": "A",
-          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
         },
-        "2026-11-24": {
+        "2026-12-15": {
           "status": "special",
           "mode": "A",
-          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
         },
-        "2026-11-25": {
+        "2026-12-16": {
           "status": "special",
           "mode": "A",
-          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
         },
-        "2026-11-26": {
+        "2026-12-17": {
           "status": "special",
           "mode": "A",
-          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
         },
-        "2026-11-27": {
-          "status": "special",
+        "2026-12-18": {
+          "status": "changed",
           "mode": "A",
-          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf",
+          "departures": [
+            "17:30",
+            "19:20"
+          ],
+          "departure_labels": [
+            "2便",
+            "3便"
+          ]
         },
-        "2026-11-28": {
+        "2026-12-19": {
           "status": "special",
           "mode": "D",
-          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
         },
-        "2026-11-29": {
+        "2026-12-20": {
           "status": "no_service",
-          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
         },
-        "2026-11-30": {
-          "status": "special",
+        "2026-12-21": {
+          "status": "changed",
           "mode": "A",
-          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf",
+          "departures": [
+            "13:30",
+            "17:30",
+            "19:20"
+          ],
+          "departure_labels": [
+            "1便",
+            "2便",
+            "3便"
+          ]
+        },
+        "2026-12-22": {
+          "status": "special",
+          "mode": "C",
+          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
+        },
+        "2026-12-23": {
+          "status": "special",
+          "mode": "C",
+          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
+        },
+        "2026-12-24": {
+          "status": "special",
+          "mode": "C",
+          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
+        },
+        "2026-12-25": {
+          "status": "special",
+          "mode": "C",
+          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
+        },
+        "2026-12-26": {
+          "status": "special",
+          "mode": "C",
+          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
+        },
+        "2026-12-27": {
+          "status": "no_service",
+          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
+        },
+        "2026-12-28": {
+          "status": "special",
+          "mode": "C",
+          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
+        },
+        "2026-12-29": {
+          "status": "no_service",
+          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
+        },
+        "2026-12-30": {
+          "status": "no_service",
+          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
+        },
+        "2026-12-31": {
+          "status": "no_service",
+          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
         }
       },
-      "topic_url": "https://www.fgmeisei.ed.jp/topics/13173/",
+      "topic_url": "https://www.fgmeisei.ed.jp/topics/13267/",
       "parser_status": "coordinate_calendar",
       "months": {
-        "2026-11": {
-          "coverage_month": "2026-11",
-          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf",
-          "topic_url": "https://www.fgmeisei.ed.jp/topics/13173/",
+        "2026-12": {
+          "coverage_month": "2026-12",
+          "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf",
+          "topic_url": "https://www.fgmeisei.ed.jp/topics/13267/",
           "overrides": {
-            "2026-11-01": {
-              "status": "no_service",
-              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+            "2026-12-01": {
+              "status": "changed",
+              "mode": "A",
+              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf",
+              "departures": [
+                "17:30",
+                "19:20"
+              ],
+              "departure_labels": [
+                "2便",
+                "3便"
+              ]
             },
-            "2026-11-02": {
+            "2026-12-02": {
+              "status": "changed",
+              "mode": "A",
+              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf",
+              "note": "変更後の時刻は公式PDFを確認してください。"
+            },
+            "2026-12-03": {
               "status": "special",
               "mode": "A",
-              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
             },
-            "2026-11-03": {
-              "status": "no_service",
-              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
-            },
-            "2026-11-04": {
+            "2026-12-04": {
               "status": "special",
               "mode": "A",
-              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
             },
-            "2026-11-05": {
-              "status": "special",
-              "mode": "A",
-              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
-            },
-            "2026-11-06": {
-              "status": "special",
-              "mode": "A",
-              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
-            },
-            "2026-11-07": {
+            "2026-12-05": {
               "status": "special",
               "mode": "C",
-              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
             },
-            "2026-11-08": {
+            "2026-12-06": {
               "status": "no_service",
-              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
             },
-            "2026-11-09": {
+            "2026-12-07": {
               "status": "special",
               "mode": "A",
-              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
             },
-            "2026-11-10": {
+            "2026-12-08": {
               "status": "special",
               "mode": "A",
-              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
             },
-            "2026-11-11": {
+            "2026-12-09": {
               "status": "special",
               "mode": "A",
-              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
             },
-            "2026-11-12": {
+            "2026-12-10": {
               "status": "special",
               "mode": "A",
-              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
             },
-            "2026-11-13": {
+            "2026-12-11": {
               "status": "special",
               "mode": "A",
-              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
             },
-            "2026-11-14": {
-              "status": "special",
-              "mode": "B",
-              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
-            },
-            "2026-11-15": {
-              "status": "no_service",
-              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
-            },
-            "2026-11-16": {
-              "status": "special",
-              "mode": "A",
-              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
-            },
-            "2026-11-17": {
-              "status": "special",
-              "mode": "A",
-              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
-            },
-            "2026-11-18": {
-              "status": "changed",
-              "mode": "A",
-              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf",
-              "departures": [
-                "13:30",
-                "17:10",
-                "19:20"
-              ],
-              "departure_labels": [
-                "1便",
-                "2便",
-                "3便"
-              ]
-            },
-            "2026-11-19": {
-              "status": "changed",
-              "mode": "A",
-              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf",
-              "departures": [
-                "13:30",
-                "17:10",
-                "19:20"
-              ],
-              "departure_labels": [
-                "1便",
-                "2便",
-                "3便"
-              ]
-            },
-            "2026-11-20": {
-              "status": "changed",
-              "mode": "A",
-              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf",
-              "departures": [
-                "13:30",
-                "17:10",
-                "19:20"
-              ],
-              "departure_labels": [
-                "1便",
-                "2便",
-                "3便"
-              ]
-            },
-            "2026-11-21": {
+            "2026-12-12": {
               "status": "special",
               "mode": "D",
-              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
             },
-            "2026-11-22": {
+            "2026-12-13": {
               "status": "no_service",
-              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
             },
-            "2026-11-23": {
+            "2026-12-14": {
               "status": "special",
               "mode": "A",
-              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
             },
-            "2026-11-24": {
+            "2026-12-15": {
               "status": "special",
               "mode": "A",
-              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
             },
-            "2026-11-25": {
+            "2026-12-16": {
               "status": "special",
               "mode": "A",
-              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
             },
-            "2026-11-26": {
+            "2026-12-17": {
               "status": "special",
               "mode": "A",
-              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
             },
-            "2026-11-27": {
-              "status": "special",
+            "2026-12-18": {
+              "status": "changed",
               "mode": "A",
-              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf",
+              "departures": [
+                "17:30",
+                "19:20"
+              ],
+              "departure_labels": [
+                "2便",
+                "3便"
+              ]
             },
-            "2026-11-28": {
+            "2026-12-19": {
               "status": "special",
               "mode": "D",
-              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
             },
-            "2026-11-29": {
+            "2026-12-20": {
               "status": "no_service",
-              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
             },
-            "2026-11-30": {
-              "status": "special",
+            "2026-12-21": {
+              "status": "changed",
               "mode": "A",
-              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年11月-順心作成-.pdf"
+              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf",
+              "departures": [
+                "13:30",
+                "17:30",
+                "19:20"
+              ],
+              "departure_labels": [
+                "1便",
+                "2便",
+                "3便"
+              ]
+            },
+            "2026-12-22": {
+              "status": "special",
+              "mode": "C",
+              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
+            },
+            "2026-12-23": {
+              "status": "special",
+              "mode": "C",
+              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
+            },
+            "2026-12-24": {
+              "status": "special",
+              "mode": "C",
+              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
+            },
+            "2026-12-25": {
+              "status": "special",
+              "mode": "C",
+              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
+            },
+            "2026-12-26": {
+              "status": "special",
+              "mode": "C",
+              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
+            },
+            "2026-12-27": {
+              "status": "no_service",
+              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
+            },
+            "2026-12-28": {
+              "status": "special",
+              "mode": "C",
+              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
+            },
+            "2026-12-29": {
+              "status": "no_service",
+              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
+            },
+            "2026-12-30": {
+              "status": "no_service",
+              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
+            },
+            "2026-12-31": {
+              "status": "no_service",
+              "source_url": "https://www.fgmeisei.ed.jp/wp-content/uploads/御前崎便2026年12月-順心作成.pdf"
             }
           },
           "parser_status": "coordinate_calendar",
-          "source_sha256": "f9dac9da43ce4f376616794fc9b21013aff74b88b6fed457e13fda9b1cd040af"
+          "source_sha256": "1fdc12fd3d013f4be314f2e84350a2cdfbd5197c62e942eaa0ce30e4031d1cde"
         }
       }
     }
   },
-  "last_topic_title": "2026年11月変更案内",
-  "last_topic_url": "https://www.fgmeisei.ed.jp/topics/13173/",
-  "update_errors": [
-    "https://www.fgmeisei.ed.jp/topics/13267/ hainan: カレンダーの日付行が不足しています"
-  ]
+  "last_topic_title": "2026年12月変更案内",
+  "last_topic_url": "https://www.fgmeisei.ed.jp/topics/13267/",
+  "update_errors": []
 }
