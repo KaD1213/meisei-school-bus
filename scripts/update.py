@@ -127,8 +127,14 @@ def parse_calendar_pdf(content, year, month, source_url):
             spacing = (headers[-1]['x0'] - headers[0]['x0']) / 6
             edges = [left] + [(headers[i-1]['x0'] + headers[i]['x0']) / 2 + spacing / 2 - 10 for i in range(1, 7)] + [headers[-1]['x0'] + spacing - 10]
             top = max(w['bottom'] for w in headers)
-            # Stop before the separate explanatory tables below the calendar.
-            note_top = min((w['top'] for w in words if '運行について' in normalize(w['text']) and w['top'] > top), default=page.height)
+            # Notes beside the calendar may start before its last week.
+            # Only headings within the calendar's columns can end the scan.
+            note_top = min(
+                (w['top'] for w in words
+                 if top < w['top'] and left <= w['x0'] < edges[-1]
+                 and '運行について' in normalize(w['text'])),
+                default=page.height,
+            )
             numbers = [w for w in words if top <= w['top'] < note_top and left <= w['x0'] < edges[-1]
                        and re.fullmatch(r'\d{1,2}', normalize(w['text']))]
             rows = []
