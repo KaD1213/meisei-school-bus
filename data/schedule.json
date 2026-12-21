@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-21T00:24:26.373641+00:00",
+  "generated_at": "2026-12-21T10:38:30.573893+00:00",
   "source_site": "https://www.fgmeisei.ed.jp/",
   "routes": {
     "hainan": {
@@ -694,5 +694,7 @@
   },
   "last_topic_title": "2026年12月変更案内",
   "last_topic_url": "https://www.fgmeisei.ed.jp/topics/13267/",
-  "update_errors": []
+  "update_errors": [
+    "https://www.fgmeisei.ed.jp/topics/13329/ hainan: 2027-01-01: 便を確実に判定できません"
+  ]
 }
